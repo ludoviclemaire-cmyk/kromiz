@@ -1,1 +1,115 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KROMIZ TV</title><link rel="stylesheet" href="style.css"></head><body><header><div class="logo">K<span>ROMIZ</span> TV</div><nav><button data-scroll="home">ACCUEIL</button><button data-scroll="catalog">CATALOGUE</button><button data-scroll="about">À PROPOS</button></nav></header><main><section id="home" class="hero"><p class="gold">VOTRE CINÉMA, SUR GRAND ÉCRAN</p><h1>Le prochain film<br><i>commence ici.</i></h1><p>Retrouvez Kromiz depuis une interface pensée pour votre téléviseur.</p><button class="primary" id="open">OUVRIR KROMIZ　›</button><button class="secondary" data-scroll="catalog">DÉCOUVRIR</button><div class="mark">K<span>TV</span></div></section><section id="catalog"><p class="gold">À DÉCOUVRIR</p><h2>Votre sélection</h2><div class="cards"><button class="card" data-url="https://kromiz.com/dhluct2o1mstda/b/kromiz/1518723232"><b> K </b><strong>Fiche Kromiz</strong><small>Ouvrir la fiche partagée</small></button><button class="card" data-url="https://kromiz.com/"><b>FILMS</b><strong>Catalogue Kromiz</strong><small>Consulter le site officiel</small></button></div></section><section id="about"><p class="gold">KROMIZ TV · ÉDITION VIDAA</p><h2>Une interface conçue pour la télécommande.</h2><p>Cette application donne accès au site Kromiz. La disponibilité du catalogue et de la lecture dépend du site, de ses conditions d'utilisation et de la compatibilité du téléviseur.</p></section></main><footer>KROMIZ TV <span>NOIR & OR · VIDAA</span></footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>KROMIZ TV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">K</span><span>KROMIZ <b>TV</b></span></div>
+      <nav id="main-nav" aria-label="Navigation principale">
+        <button class="nav-btn active" data-action="home">Accueil</button>
+        <button class="nav-btn" data-action="catalogue">Catalogue</button>
+        <button class="nav-btn" data-action="genres">Genres</button>
+        <button class="nav-btn" data-action="search">Recherche</button>
+      </nav>
+      <div class="status">ÉDITION VIDAA</div>
+    </header>
+
+    <main>
+      <section id="home-screen" class="screen active">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">LE CINÉMA À LA MAISON</p>
+            <h1>Votre prochaine<br><em>séance commence ici.</em></h1>
+            <p class="hero-sub">Parcourez le catalogue Kromiz depuis une interface pensée pour votre télécommande.</p>
+            <div class="actions">
+              <button class="primary focusable" data-action="featured">Voir la sélection</button>
+              <button class="secondary focusable" data-action="catalogue">Explorer le catalogue</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true"><div class="poster-glow"></div><div class="poster-card"><span>UNE SOIRÉE</span><strong>CINÉMA</strong><small>KROMIZ TV</small></div></div>
+        </div>
+        <section class="rail-section">
+          <div class="section-head"><h2>À découvrir</h2><span>UNE SÉLECTION KROMIZ</span></div>
+          <div class="cards" id="featured-cards">
+            <button class="movie-card focusable" data-movie="focker"><span class="poster poster-one"><small>COMÉDIE</small><b>MON BEAU-PÈRE,<br>MA BELLE-FILLE<br>ET MOI</b></span><span class="movie-title">Mon beau-père, ma belle-fille et moi</span><span class="movie-meta">2026 · Comédie</span></button>
+            <button class="movie-card focusable" data-movie="hunger"><span class="poster poster-two"><small>À L'AFFICHE</small><b>HUNGER<br>GAMES</b></span><span class="movie-title">Hunger Games : Lever de soleil sur la moisson</span><span class="movie-meta">2026 · Aventure</span></button>
+            <button class="movie-card focusable" data-movie="digger"><span class="poster poster-three"><small>À L'AFFICHE</small><b>DIGGER</b></span><span class="movie-title">Digger</span><span class="movie-meta">2026 · À découvrir</span></button>
+            <button class="movie-card focusable" data-movie="ghost"><span class="poster poster-four"><small>ACTION</small><b>GHOST<br>SOLDIER</b></span><span class="movie-title">Ghost Soldier</span><span class="movie-meta">2026 · Action</span></button>
+            <button class="movie-card focusable" data-movie="scarface"><span class="poster poster-five"><small>CLASSIQUE</small><b>SCARFACE</b></span><span class="movie-title">Scarface</span><span class="movie-meta">1983 · Action</span></button>
+          </div>
+        </section>
+      </section>
+
+      <section id="catalogue-screen" class="screen">
+        <div class="page-title"><p class="eyebrow">KROMIZ TV</p><h1>Catalogue</h1><p>Une sélection de titres référencés sur la page Kromiz partagée.</p></div>
+        <div class="category-row">
+          <button class="chip focusable selected" data-genre="Tous">Tous</button>
+          <button class="chip focusable" data-genre="Action">Action</button>
+          <button class="chip focusable" data-genre="Comédie">Comédie</button>
+          <button class="chip focusable" data-genre="Aventure">Aventure</button>
+          <button class="chip focusable" data-genre="Drame">Drame</button>
+          <button class="chip focusable" data-genre="Fantastique">Fantastique</button>
+        </div>
+        <div class="catalogue-grid" id="catalogue-grid"></div>
+      </section>
+
+      <section id="genres-screen" class="screen">
+        <div class="page-title"><p class="eyebrow">CHOISISSEZ VOTRE AMBIANCE</p><h1>Explorer par genre</h1></div>
+        <div class="genre-grid">
+          <button class="genre-tile focusable" data-genre="Action">ACTION <span>Adrénaline et aventures</span></button>
+          <button class="genre-tile focusable" data-genre="Comédie">COMÉDIE <span>Pour se détendre</span></button>
+          <button class="genre-tile focusable" data-genre="Aventure">AVENTURE <span>Partir plus loin</span></button>
+          <button class="genre-tile focusable" data-genre="Drame">DRAME <span>Histoires fortes</span></button>
+          <button class="genre-tile focusable" data-genre="Fantastique">FANTASTIQUE <span>Changer de monde</span></button>
+          <button class="genre-tile focusable" data-genre="Horreur">HORREUR <span>Frissons garantis</span></button>
+        </div>
+      </section>
+
+      <section id="search-screen" class="screen">
+        <div class="page-title"><p class="eyebrow">RETROUVER UN FILM</p><h1>Recherche</h1></div>
+        <label class="search-wrap"><span>⌕</span><input id="search-input" type="text" placeholder="Rechercher un titre…" autocomplete="off"></label>
+        <div class="catalogue-grid" id="search-results"></div>
+      </section>
+
+      <section id="detail-screen" class="screen">
+        <button class="back-link focusable" data-action="back">← Retour</button>
+        <div class="detail-layout">
+          <div class="detail-poster" id="detail-poster"><span>KROMIZ TV</span></div>
+          <div class="detail-copy">
+            <p class="eyebrow" id="detail-genre">À L'AFFICHE</p>
+            <h1 id="detail-title">Titre du film</h1>
+            <p class="detail-meta" id="detail-meta"></p>
+            <p id="detail-description" class="detail-description"></p>
+            <div class="actions">
+              <button class="primary focusable" id="play-button">▶ Regarder</button>
+              <button class="secondary focusable" id="open-kromiz">Ouvrir la fiche Kromiz</button>
+            </div>
+            <p class="notice">La lecture intégrée dépend de l'autorisation du lecteur vidéo externe et de sa compatibilité avec VIDAA.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="player-screen" class="screen player-screen">
+        <div class="player-top"><button class="secondary focusable" data-action="back">← Fiche du film</button><span id="player-title">LECTEUR KROMIZ</span></div>
+        <div class="player-frame-wrap">
+          <iframe id="video-frame" title="Lecteur vidéo Kromiz" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div id="player-fallback" class="player-fallback">
+            <h2>Le lecteur externe ne s'affiche pas ici.</h2>
+            <p>Le service vidéo peut interdire l'intégration dans une autre page. Tu peux l'ouvrir directement sur la fiche Kromiz.</p>
+            <button class="primary focusable" id="fallback-open">Ouvrir le lecteur sur Kromiz</button>
+          </div>
+        </div>
+        <p class="player-help">Touche Retour : revenir à la fiche du film.</p>
+      </section>
+    </main>
+    <footer><span>KROMIZ <b>TV</b></span><span>Prototype VIDAA · Navigation télécommande</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
