@@ -1,0 +1,1 @@
+Remplacer à la racine du dépôt les fichiers index.html et ajouter style-v4.css, app-v4.js. Puis ouvrir https://ludoviclemaire-cmyk.github.io/kromiz/?test=v4 . JavaScript ES5 pour navigateurs TV plus anciens. Catalogue de démonstration, pas de flux réel inclus.
